@@ -28,7 +28,7 @@ A two-player dice game that runs in your browser. Take turns rolling the dice, b
 
 1. Clone the repository with `git clone https://github.com/mhdxo-66/Pig-Game.git`
 2. Go into the project folder with `cd Pig-Game`
-3. Open the project files inside the `Sources` folder, then open `index.html` in your browser.
+3. Open the project files inside the `src` folder, then open `index.html` in your browser.
 
 You can also serve it with a local server, for example `python -m http.server 8000`, and then visit `http://localhost:8000`.
 
