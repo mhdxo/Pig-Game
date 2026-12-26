@@ -1,13 +1,13 @@
 * {
-  transition: all 0.3s;
-  font-family: cursive;
   border-radius: 25px;
   text-align: center;
 }
 
 body {
+  transition: all 0.3s;
   background: linear-gradient(to top left, #bf2e34, #753682 50%, #bf2e34 100%);
   background-attachment: fixed;
+  font-family: cursive;
   opacity: 0.7;
 }
 
